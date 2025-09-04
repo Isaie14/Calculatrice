@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Calculatrice avec expression</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" media="screen" href="expr.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="cal">
+        <header>
+          <h1>Calculatrice</h1>
+          <button type="button" id="historique">
+            <i class="fa-solid fa-clipboard-list"></i>
+          </button>
+        </header>
+        <div class="grid">
+          <div class="screen" id="screen" aria-live="polite">0</div>
+          <span class="result">0</span>
+          <!-- prettier-ignore -->
+          <button type="button" class="input" aria-label="zero" id="zero">0</button>
+          <!-- prettier-ignore -->
+          <button type="button" class="input" aria-label="one" id="one">1</button>
+          <!-- prettier-ignore -->
+          <button type="button" class="input" aria-label="two" id="two">2</button
+
+
+
+          ><!-- prettier-ignore -->
+          <button type="button" class="input" aria-label="three" id="three">3</button
+
+
+
+          ><!-- prettier-ignore -->
+          <button type="button" class="input" aria-label="four" id="four">4</button
+
+
+
+          ><!-- prettier-ignore -->
+          <button type="button" class="input" aria-label="five" id="five">5</button
+
+
+
+          ><!-- prettier-ignore -->
+          <button type="button" class="input" aria-label="six" id="six">6</button
+
+
+
+          ><!-- prettier-ignore -->
+          <button type="button" class="input" aria-label="seven" id="seven">7</button
+
+
+
+          ><!-- prettier-ignore -->
+          <button type="button" class="input" aria-label="eight" id="eight">8</button
+
+
+
+          ><!-- prettier-ignore -->
+          <button type="button" class="input" aria-label="nine" id="nine">9</button
+
+
+
+          ><!-- prettier-ignore -->
+          <button type="button" class="input" aria-label="point" id="point">.</button
+
+
+
+          ><!-- prettier-ignore -->
+          <button type="button" class="input" aria-label="plus" id="plus">+</button
+
+
+
+          ><!-- prettier-ignore -->
+          <button type="button" class="input" aria-label="minus" id="minus">-</button
+
+
+
+          ><!-- prettier-ignore -->
+          <button type="button" class="input" aria-label="divide" id="divide">/</button
+
+
+
+          ><!-- prettier-ignore -->
+          <button type="button" class="input" aria-label="times" id="cross">x</button
+
+
+
+          ><!-- prettier-ignore -->
+          <button type="button" class="input" aria-label="modulo" id="modulo">%</button
+
+
+
+          ><!-- prettier-ignore -->
+          <button type="button" id="equal" aria-label="equal">=</button
+
+
+
+          ><!-- prettier-ignore -->
+          <button type="button" id="delete" aria-label="delete">
+            <i class="fa-solid fa-delete-left"></i>
+          </button>
+          <button type="button" id="clear" aria-label="clear">C</button>
+        </div>
+      </div>
+      <div class="list-hist hidden">
+        <button type="button" id="close-historique">x</button>
+        <ul id="list-result"></ul>
+      </div>
+    </div>
+  </body>
+</html>
+
+<script type="module" src="expr.js"></script>

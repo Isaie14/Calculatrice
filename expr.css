@@ -1,0 +1,210 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(180, 112, 135);
+}
+.container {
+  width: 80%;
+  aspect-ratio: 1/1;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+}
+.cal {
+  width: 90%;
+  aspect-ratio: 1/1;
+  background-color: lavenderblush;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+header {
+  display: flex;
+  align-items: center;
+  gap: 45%;
+}
+h1 {
+  color: palevioletred;
+  margin: 10px 0;
+}
+#historique {
+  padding: 10px;
+}
+.grid {
+  width: 90%;
+  height: 80%;
+  display: grid;
+  grid-template-areas:
+    "text text text text"
+    "clear delete modulo divide "
+    "seven eight nine cross"
+    "four five six minus"
+    "one two three plus"
+    "zero point equal plus";
+  gap: 8px;
+}
+.screen {
+  grid-area: text;
+  border: 2px solid palevioletred;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 2rem;
+  min-height: 45px;
+  background-color: white;
+  text-align: right;
+  overflow-x: auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 5px;
+}
+.result {
+  position: absolute;
+  top: 33%;
+  left: 20%;
+  font-size: 1.3rem;
+  color: gray;
+}
+
+button {
+  border-radius: 10px;
+
+  font-size: 1.2rem;
+  color: white;
+  border: none;
+  background-color: palevioletred;
+  transition: all 0.3 ease;
+}
+button:hover {
+  background-color: darkmagenta;
+  transform: scale(1.1);
+  outline: 2px outset rgb(180, 112, 135);
+}
+button:active {
+  transform: scale(0.95);
+  background-color: deeppink;
+  outline: 2px inset whitesmoke;
+}
+
+.list-hist {
+  width: 72%;
+  aspect-ratio: 1/1;
+  background-color: palevioletred;
+  border-radius: 20px;
+  position: fixed;
+  transform: translateY(-0%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+#close-historique {
+  padding: 10px;
+  background-color: red;
+  align-self: flex-end;
+  margin-right: 10%;
+}
+ul {
+  list-style-type: none;
+  background-color: white;
+  width: 80%;
+  aspect-ratio: 1/1;
+  border-radius: 20px;
+  gap: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: 10px;
+}
+li {
+  background-color: palevioletred;
+  color: white;
+  width: 100%;
+  border-radius: 5px;
+  text-align: right;
+  padding-right: 5px;
+}
+.hidden {
+  display: none;
+}
+/*placement grid*/
+
+#zero {
+  grid-area: zero;
+}
+#one {
+  grid-area: one;
+}
+#two {
+  grid-area: two;
+}
+#three {
+  grid-area: three;
+}
+#four {
+  grid-area: four;
+}
+#five {
+  grid-area: five;
+}
+#six {
+  grid-area: six;
+}
+#seven {
+  grid-area: seven;
+}
+#eight {
+  grid-area: eight;
+}
+#nine {
+  grid-area: nine;
+}
+#plus {
+  grid-area: plus;
+}
+#minus {
+  grid-area: minus;
+}
+#cross {
+  grid-area: cross;
+}
+#point {
+  grid-area: point;
+}
+#modulo {
+  grid-area: modulo;
+}
+#delete {
+  grid-area: delete;
+}
+#equal {
+  grid-area: equal;
+}
+#clear {
+  grid-area: clear;
+}
+@media screen and (min-width: 800px) {
+  .container {
+    width: 40%;
+  }
+  .result {
+    top: 28%;
+    left: 35%;
+  }
+  header {
+    gap: 68%;
+  }
+}
